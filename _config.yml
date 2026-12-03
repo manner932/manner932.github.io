@@ -2,7 +2,7 @@ title: "Manner Bohan Su"
 description: "Ph.D. candidate in Finance at Peking University. Research in asset pricing, macro-finance, and market microstructure, with a focus on China."
 url: "https://manner932.github.io"
 baseurl: ""
-photo: ""
+photo: "/assets/portrait.jpg"
 cv_url: ""
 markdown: kramdown
 permalink: pretty
